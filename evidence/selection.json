@@ -1,0 +1,222 @@
+[
+  {
+    "name": "MRZ",
+    "blocked": 1,
+    "excess": "62693/1260"
+  },
+  {
+    "name": "CNB",
+    "blocked": 1,
+    "excess": "15634/315"
+  },
+  {
+    "name": "WGE",
+    "blocked": 1,
+    "excess": "29803/630"
+  },
+  {
+    "name": "LHG",
+    "blocked": 1,
+    "excess": "16741/360"
+  },
+  {
+    "name": "BRK",
+    "blocked": 1,
+    "excess": "84109/2520"
+  },
+  {
+    "name": "MHU",
+    "blocked": 1,
+    "excess": "13471/420"
+  },
+  {
+    "name": "NAA",
+    "blocked": 1,
+    "excess": "16147/504"
+  },
+  {
+    "name": "PTJ",
+    "blocked": 1,
+    "excess": "10547/630"
+  },
+  {
+    "name": "DBO",
+    "blocked": 1,
+    "excess": "186/35"
+  },
+  {
+    "name": "ADL",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "AVV",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "MBW",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "MEB",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "NTL",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "KGC",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "BNK",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "CFS",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "TMW",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "BHQ",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "BHS",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "PUG",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "LDH",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "ARM",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "CPD",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "DPO",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "LSY",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "PKE",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "BWT",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "GFF",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "PQQ",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "WYA",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "KNS",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "CED",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "MYA",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "OLP",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "CAZ",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "OOM",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "PLO",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "FLS",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "PXH",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "NRA",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "MGB",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "WSI",
+    "blocked": 0,
+    "excess": "0"
+  },
+  {
+    "name": "LBH",
+    "blocked": 0,
+    "excess": "0"
+  }
+]

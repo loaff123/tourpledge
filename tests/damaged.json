@@ -1,0 +1,224 @@
+{
+  "ranges": [
+    {
+      "low": "6",
+      "high": "6"
+    },
+    {
+      "low": "10",
+      "high": "10"
+    },
+    {
+      "low": "14",
+      "high": "14"
+    }
+  ],
+  "input": {
+    "names": [
+      "Hub",
+      "North",
+      "East",
+      "West"
+    ],
+    "matrix": [
+      [
+        0,
+        3,
+        5,
+        7
+      ],
+      [
+        3,
+        0,
+        8,
+        10
+      ],
+      [
+        5,
+        8,
+        0,
+        12
+      ],
+      [
+        7,
+        10,
+        12,
+        0
+      ]
+    ]
+  },
+  "total": 30,
+  "route": [
+    0,
+    3,
+    2,
+    1,
+    0
+  ],
+  "recovery": "30",
+  "shortfall": "0",
+  "adjustment": "0",
+  "cover": [
+    {
+      "mask": 7,
+      "weight": "1"
+    }
+  ],
+  "groups": [
+    {
+      "mask": 1,
+      "cost": 6,
+      "route": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "mask": 2,
+      "cost": 10,
+      "route": [
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "mask": 3,
+      "cost": 16,
+      "route": [
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "mask": 4,
+      "cost": 14,
+      "route": [
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "mask": 5,
+      "cost": 20,
+      "route": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "mask": 6,
+      "cost": 24,
+      "route": [
+        0,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "mask": 7,
+      "cost": 30,
+      "route": [
+        0,
+        3,
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "plans": {
+    "shapley": {
+      "shares": [
+        "6",
+        "10",
+        "14"
+      ],
+      "blocked": 0,
+      "worst": 0,
+      "excess": "0"
+    },
+    "proportional": {
+      "shares": [
+        "6",
+        "10",
+        "14"
+      ],
+      "blocked": 0,
+      "worst": 0,
+      "excess": "0"
+    },
+    "stable": {
+      "shares": [
+        "6",
+        "10",
+        "14"
+      ],
+      "blocked": 0,
+      "worst": 0,
+      "excess": "0"
+    },
+    "matched": {
+      "shares": [
+        "6",
+        "10",
+        "14"
+      ],
+      "blocked": 0,
+      "worst": 0,
+      "excess": "0"
+    },
+    "balanced": {
+      "shares": [
+        "6",
+        "10",
+        "14"
+      ],
+      "blocked": 0,
+      "worst": 0,
+      "excess": "0"
+    }
+  },
+  "proof": {
+    "lambda": "0",
+    "terms": [
+      {
+        "row": 9,
+        "weight": "1/2"
+      },
+      {
+        "row": 8,
+        "weight": "1/2"
+      }
+    ],
+    "movement": {
+      "lambda": "0",
+      "mu": "0",
+      "terms": [
+        {
+          "row": 7,
+          "weight": "1"
+        },
+        {
+          "row": 14,
+          "weight": "1"
+        },
+        {
+          "row": 16,
+          "weight": "1"
+        },
+        {
+          "row": 18,
+          "weight": "1"
+        }
+      ]
+    }
+  }
+}

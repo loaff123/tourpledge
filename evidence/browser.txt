@@ -1,0 +1,4 @@
+Chromium 156.0.8078.79 local /tourpledge/
+1280 reload, EN/ZH, four axe scans, keyboard, group witness, optimal ranges, weighted cover and matched charges, custom input, error recovery, 4 downloads, assets, clean console
+390 reload, EN/ZH, four axe scans, keyboard, group witness, optimal ranges, weighted cover and matched charges, custom input, error recovery, 4 downloads, assets, clean console
+320 reload, EN/ZH, four axe scans, keyboard, group witness, optimal ranges, weighted cover and matched charges, custom input, error recovery, 4 downloads, assets, clean console
