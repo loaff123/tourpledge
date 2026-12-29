@@ -1,5 +1,7 @@
 # TourPledge
 
+[Open TourPledge · 在线体验](https://loaff123.github.io/tourpledge/)
+
 Eight of nine customers can save **49.76 cost units** by leaving the shared tour in the airport example. Their Shapley shares add up to 3,661.76. Their own shortest return tour costs 3,612. A different split covers the same 3,873-unit bill and removes that incentive for every group.
 
 TourPledge compares ways to share a depot tour, checks every possible breakaway group and calculates how much of the bill can be recovered without overcharging any group. If full recovery is impossible, it shows the smallest outside contribution and the group costs that prove it. All computation runs locally.
